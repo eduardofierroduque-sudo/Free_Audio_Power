@@ -1,0 +1,24 @@
+# Entornos virtuales y dependencias instaladas localmente
+.venv/
+venv/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+
+# Audio y archivos temporales generados por la aplicación
+Audio/
+_progreso/
+*.mp3
+*.wav
+
+# Configuración local y secretos
+.env
+.env.*
+*.key
+*.pem
+
+# Archivos del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store

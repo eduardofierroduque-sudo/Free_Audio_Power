@@ -1,0 +1,11 @@
+test_100_pages_and_text (test_core.CoreTest.test_100_pages_and_text) ... ok
+test_resume_full_pdf (test_core.CoreTest.test_resume_full_pdf) ... ok
+test_split_limits_and_text (test_core.CoreTest.test_split_limits_and_text) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 6.057s
+
+OK
+100 páginas, 17900 palabras, 100 fragmentos.
+Recuperación 3/100, 97 regenerados, 10 pistas MP3 decodificables, segunda ejecución: cero síntesis.
+Exportación WAV validada.
